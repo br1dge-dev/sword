@@ -34,5 +34,10 @@
     "eslint": "9.39.2",
     "eslint-config-next": "16.4.5",
     "typescript": "5.9.3"
+  },
+  "overrides": {
+    "viem": {
+      "ws": "^8.23.4"
+    }
   }
 }
